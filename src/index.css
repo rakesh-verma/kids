@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;700;800&display=swap');
+
+:root {
+  --sky-top: #7ec8e3;
+  --sky-mid: #b8e0d2;
+  --meadow: #d8f3dc;
+  --ink: #1b4332;
+  --ink-soft: #2d6a4f;
+  --panel: rgba(255, 255, 255, 0.72);
+  --panel-strong: #ffffff;
+  --accent: #40916c;
+  --accent-deep: #1b4332;
+  --coral: #f07167;
+  --sun: #ffd166;
+  --tile: #52b788;
+  --tile-shadow: #2d6a4f;
+  --slot: rgba(27, 67, 50, 0.08);
+  --success: #2d6a4f;
+  --wrong: #e63946;
+  --radius: 22px;
+  --shadow: 0 18px 40px rgba(27, 67, 50, 0.12);
+  --font-display: 'Fredoka', system-ui, sans-serif;
+  --font-body: 'Nunito', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 20%, rgba(255, 209, 102, 0.35), transparent 28%),
+    radial-gradient(circle at 85% 10%, rgba(255, 255, 255, 0.45), transparent 24%),
+    linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 42%, var(--meadow) 100%);
+  background-attachment: fixed;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
